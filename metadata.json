@@ -1,0 +1,6 @@
+{
+  "name": "تحدي الابطال :مسابقة لايف",
+  "description": "تطبيق تحدي الابطال :مسابقة لايف - نسخة متجر أمازون (Amazon Appstore) بنظام اشتراك VIP بدون إعلانات، مع مؤثرات صوتية كاملة وتحدي مباشر أونلاين.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
